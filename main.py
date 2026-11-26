@@ -8,7 +8,7 @@ deterministic, no network, no sibling imports.
 
 import os
 
-ENTRY = "The Rusty Bolts \u2014 a robot band that tunes up in binary and solos so hard their own screws loosen."
+ENTRY = "The Rusty Bolts \u2014 a robot band that tunes up in binary and solos so hard they shake their own screws loose."
 
 
 def main():
